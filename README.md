@@ -6,7 +6,7 @@ Monitoramento, diagnóstico e benchmarks para Windows x64.
 
 ## Primeira execução
 
-Baixe o arquivo ZyonLab-8.9.6.zip em **Assets**, extraia a pasta completa e execute **ZyonLab.exe**. Mantenha as DLLs, os módulos e o catálogo ao lado do programa. Requer WebView2 Runtime, .NET Framework 4.8 e autorização de administrador.
+Baixe o arquivo ZyonLab-8.9.7.zip em **Assets**, extraia a pasta completa e execute **ZyonLab.exe**. Mantenha as DLLs, os módulos e o catálogo ao lado do programa. Requer WebView2 Runtime, .NET Framework 4.8 e autorização de administrador.
 
 Atualizações são opcionais. A partir de 8.9.6, consulte **Manutenção → Verificar atualização**. Extraia cada versão em sua própria pasta para poder voltar à anterior.
 
